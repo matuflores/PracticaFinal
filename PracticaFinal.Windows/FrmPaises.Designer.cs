@@ -1,0 +1,229 @@
+﻿namespace PracticaFinal.Windows
+{
+    partial class FrmPaises
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            splitContainer1 = new SplitContainer();
+            dgvDatos = new DataGridView();
+            PaisId = new DataGridViewTextBoxColumn();
+            NombrePais = new DataGridViewTextBoxColumn();
+            toolStrip1 = new ToolStrip();
+            btnNuevo = new ToolStripButton();
+            btnBorrar = new ToolStripButton();
+            btnEditar = new ToolStripButton();
+            toolStripSeparator1 = new ToolStripSeparator();
+            btnFiltrar = new ToolStripButton();
+            btnRefresh = new ToolStripButton();
+            toolStripSeparator2 = new ToolStripSeparator();
+            btnPrint = new ToolStripButton();
+            btnCerrar = new ToolStripButton();
+            ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
+            splitContainer1.Panel1.SuspendLayout();
+            splitContainer1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvDatos).BeginInit();
+            toolStrip1.SuspendLayout();
+            SuspendLayout();
+            // 
+            // splitContainer1
+            // 
+            splitContainer1.Dock = DockStyle.Fill;
+            splitContainer1.Location = new Point(0, 0);
+            splitContainer1.Name = "splitContainer1";
+            splitContainer1.Orientation = Orientation.Horizontal;
+            // 
+            // splitContainer1.Panel1
+            // 
+            splitContainer1.Panel1.Controls.Add(dgvDatos);
+            splitContainer1.Panel1.Controls.Add(toolStrip1);
+            splitContainer1.Size = new Size(414, 361);
+            splitContainer1.SplitterDistance = 324;
+            splitContainer1.TabIndex = 0;
+            // 
+            // dgvDatos
+            // 
+            dgvDatos.AllowUserToAddRows = false;
+            dgvDatos.AllowUserToDeleteRows = false;
+            dgvDatos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvDatos.Columns.AddRange(new DataGridViewColumn[] { PaisId, NombrePais });
+            dgvDatos.Dock = DockStyle.Fill;
+            dgvDatos.Location = new Point(0, 62);
+            dgvDatos.Name = "dgvDatos";
+            dgvDatos.ReadOnly = true;
+            dgvDatos.RowHeadersVisible = false;
+            dgvDatos.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvDatos.Size = new Size(414, 262);
+            dgvDatos.TabIndex = 1;
+            // 
+            // PaisId
+            // 
+            PaisId.HeaderText = "PaisId";
+            PaisId.Name = "PaisId";
+            PaisId.ReadOnly = true;
+            PaisId.Visible = false;
+            // 
+            // NombrePais
+            // 
+            NombrePais.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            NombrePais.HeaderText = "Pais";
+            NombrePais.Name = "NombrePais";
+            NombrePais.ReadOnly = true;
+            // 
+            // toolStrip1
+            // 
+            toolStrip1.Items.AddRange(new ToolStripItem[] { btnNuevo, btnBorrar, btnEditar, toolStripSeparator1, btnFiltrar, btnRefresh, toolStripSeparator2, btnPrint, btnCerrar });
+            toolStrip1.Location = new Point(0, 0);
+            toolStrip1.Name = "toolStrip1";
+            toolStrip1.Size = new Size(414, 62);
+            toolStrip1.TabIndex = 0;
+            toolStrip1.Text = "toolStrip1";
+            // 
+            // btnNuevo
+            // 
+            btnNuevo.Image = Properties.Resources.NEW40;
+            btnNuevo.ImageScaling = ToolStripItemImageScaling.None;
+            btnNuevo.ImageTransparentColor = Color.Magenta;
+            btnNuevo.Name = "btnNuevo";
+            btnNuevo.Size = new Size(50, 59);
+            btnNuevo.Text = "NUEVO";
+            btnNuevo.TextImageRelation = TextImageRelation.ImageAboveText;
+            btnNuevo.Click += btnNuevo_Click;
+            // 
+            // btnBorrar
+            // 
+            btnBorrar.Image = Properties.Resources.DELETE40;
+            btnBorrar.ImageScaling = ToolStripItemImageScaling.None;
+            btnBorrar.ImageTransparentColor = Color.Magenta;
+            btnBorrar.Name = "btnBorrar";
+            btnBorrar.Size = new Size(56, 59);
+            btnBorrar.Text = "BORRAR";
+            btnBorrar.TextImageRelation = TextImageRelation.ImageAboveText;
+            btnBorrar.Click += btnBorrar_Click;
+            // 
+            // btnEditar
+            // 
+            btnEditar.Image = Properties.Resources.EDIT40;
+            btnEditar.ImageScaling = ToolStripItemImageScaling.None;
+            btnEditar.ImageTransparentColor = Color.Magenta;
+            btnEditar.Name = "btnEditar";
+            btnEditar.Size = new Size(49, 59);
+            btnEditar.Text = "EDITAR";
+            btnEditar.TextImageRelation = TextImageRelation.ImageAboveText;
+            btnEditar.Click += btnEditar_Click;
+            // 
+            // toolStripSeparator1
+            // 
+            toolStripSeparator1.Name = "toolStripSeparator1";
+            toolStripSeparator1.Size = new Size(6, 62);
+            // 
+            // btnFiltrar
+            // 
+            btnFiltrar.Image = Properties.Resources.FILTRO40;
+            btnFiltrar.ImageScaling = ToolStripItemImageScaling.None;
+            btnFiltrar.ImageTransparentColor = Color.Magenta;
+            btnFiltrar.Name = "btnFiltrar";
+            btnFiltrar.Size = new Size(54, 59);
+            btnFiltrar.Text = "FILTRAR";
+            btnFiltrar.TextImageRelation = TextImageRelation.ImageAboveText;
+            // 
+            // btnRefresh
+            // 
+            btnRefresh.Image = Properties.Resources.REFRESH40;
+            btnRefresh.ImageScaling = ToolStripItemImageScaling.None;
+            btnRefresh.ImageTransparentColor = Color.Magenta;
+            btnRefresh.Name = "btnRefresh";
+            btnRefresh.Size = new Size(58, 59);
+            btnRefresh.Text = "REFRESH";
+            btnRefresh.TextImageRelation = TextImageRelation.ImageAboveText;
+            // 
+            // toolStripSeparator2
+            // 
+            toolStripSeparator2.Name = "toolStripSeparator2";
+            toolStripSeparator2.Size = new Size(6, 62);
+            // 
+            // btnPrint
+            // 
+            btnPrint.Image = Properties.Resources.PRINT40;
+            btnPrint.ImageScaling = ToolStripItemImageScaling.None;
+            btnPrint.ImageTransparentColor = Color.Magenta;
+            btnPrint.Name = "btnPrint";
+            btnPrint.Size = new Size(44, 59);
+            btnPrint.Text = "PRINT";
+            btnPrint.TextImageRelation = TextImageRelation.ImageAboveText;
+            // 
+            // btnCerrar
+            // 
+            btnCerrar.Image = Properties.Resources.CLOSE40;
+            btnCerrar.ImageScaling = ToolStripItemImageScaling.None;
+            btnCerrar.ImageTransparentColor = Color.Magenta;
+            btnCerrar.Name = "btnCerrar";
+            btnCerrar.Size = new Size(54, 59);
+            btnCerrar.Text = "CERRAR";
+            btnCerrar.TextImageRelation = TextImageRelation.ImageAboveText;
+            btnCerrar.Click += btnCerrar_Click;
+            // 
+            // FrmPaises
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(414, 361);
+            ControlBox = false;
+            Controls.Add(splitContainer1);
+            MaximumSize = new Size(430, 400);
+            MinimumSize = new Size(430, 400);
+            Name = "FrmPaises";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "FrmPaises";
+            Load += FrmPaises_Load;
+            splitContainer1.Panel1.ResumeLayout(false);
+            splitContainer1.Panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)splitContainer1).EndInit();
+            splitContainer1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvDatos).EndInit();
+            toolStrip1.ResumeLayout(false);
+            toolStrip1.PerformLayout();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private SplitContainer splitContainer1;
+        private ToolStrip toolStrip1;
+        private ToolStripButton btnNuevo;
+        private ToolStripButton btnBorrar;
+        private ToolStripButton btnEditar;
+        private ToolStripSeparator toolStripSeparator1;
+        private ToolStripButton btnFiltrar;
+        private ToolStripButton btnRefresh;
+        private ToolStripSeparator toolStripSeparator2;
+        private ToolStripButton btnPrint;
+        private DataGridView dgvDatos;
+        private ToolStripButton btnCerrar;
+        private DataGridViewTextBoxColumn PaisId;
+        private DataGridViewTextBoxColumn NombrePais;
+    }
+}
